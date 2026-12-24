@@ -1691,7 +1691,7 @@ const tokens: AlphaTokenInfo[] = [
   {
     chainId: '56',
     contractAddress: '0x299ad4299da5b2b93fba4c96967b040c7f611099',
-    name: `aPriori`,
+    name: `Capricorn`,
     symbol: 'APR',
     decimals: 18,
   },
